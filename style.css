@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+  font-family: "Nunito Sans", sans-serif;
+  /* color: rgb(59, 8, 107); */
+  font-size: 20px;
+  
+}
+.main_box{
+    background: url("mini.jpg");
+    height:100vh;
+    background-size:cover;
+}
+
+/* body {
+    text-align: right;
+
+} */
+.btn_one i{
+    position: absolute;
+    left: 4px;
+    top: 11px;
+    font-size: 25px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s linear;
+}
+.sidebar_menu{
+    position: absolute;
+    left:-300px;
+    height: 100vh;
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 6px
+     rgba(255, 255, 255, 0.7);
+     transition: all 0.3s linear;
+}
+.sidebar_menu .logo{
+    position: absolute;
+    left:1%;
+    line-height: 60px;
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.4);
+     font-weight: 500;
+     color: white;
+     height: 60px;
+     width :295px;
+}
+.sidebar_menu .btn_two i{
+    color: grey;
+    font-size: 25px;       
+    line-height: 60px;
+    position: absolute;
+    left: 275px;
+     cursor: pointer;
+     transition: all 0.2s linear;
+}
+.sidebar_menu .menu{
+    position: absolute;
+    top: 60px;
+    width: 100%;
+    color:rgba(249, 241, 250, 0.9);
+}
+.sidebar_menu .menu li{
+    margin-top: 6px;
+    padding: 14px 20px;
+}
+.sidebar_menu .menu li:hover{
+    background-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 4px rgba(255, 255, 255, 0.4);
+    color: white;
+}
+.sidebar_menu .menu li a{
+    color:inherit;
+    text-decoration: none;
+}
+.sidebar_menu .menu i{
+    padding-right: 8px;
+}
+.sidebar_menu .social_media {
+    position: absolute;
+    opacity: 0.7;
+    left: 15%;
+
+    color: white;
+    bottom: 23px;
+}
+.sidebar_menu .social_media i {
+    padding: 0 12px;
+    font-size: 25px;
+    color:  white ;
+    opacity: 0.7;
+}
+#check{
+    display: none;
+}
+.btn_one:hover i{
+    font-size: 30px;
+}
+.btn_two:hover i{
+    font-size: 30px;
+
+}
+.sidebar_menu .social_media i:hover{
+    transform: scale(1:1);
+    opacity: 0.3 ;
+}
+#check:checked ~ .sidebar_menu{
+    left: 0;
+}
+#check:checked ~ .btn_one i{
+    opacity: 0;
+}
+    
